@@ -1,0 +1,53 @@
+{
+  "needsVsWants": [
+    { "id": "n1", "item": "Rent / hostel fees", "answer": "need", "explanation": "A place to live is essential. Housing comes before anything optional." },
+    { "id": "n2", "item": "Groceries for the week", "answer": "need", "explanation": "Food to survive and function is essential, though how much you spend on it can flex." },
+    { "id": "n3", "item": "Transport to school or internship", "answer": "need", "explanation": "Getting to where you earn or learn is essential, even if the mode of transport is negotiable." },
+    { "id": "n4", "item": "Course textbooks", "answer": "need", "explanation": "Required learning materials support your main goal: your education." },
+    { "id": "w1", "item": "Latest streaming subscription", "answer": "want", "explanation": "Entertainment is enjoyable but not essential. It can wait if money is tight." },
+    { "id": "w2", "item": "Eating out with friends", "answer": "want", "explanation": "Social meals are optional spending, even though they matter for wellbeing in moderation." },
+    { "id": "w3", "item": "New sneakers when your current ones are fine", "answer": "want", "explanation": "Replacing something that still works is a want, not a need." },
+    { "id": "w4", "item": "In-game purchases", "answer": "want", "explanation": "Games are optional entertainment, so purchases inside them are wants." },
+    { "id": "n5", "item": "Utility bills (light, water, data for classes)", "answer": "need", "explanation": "Basic utilities that keep you functioning day to day are needs." },
+    { "id": "w5", "item": "Trendy phone case or accessory", "answer": "want", "explanation": "Small purchases still count. If it's cosmetic rather than functional, it's a want." }
+  ],
+  "moneyMistakes": [
+    {
+      "id": "m1",
+      "title": "Impulse buying",
+      "scenario": "Ada sees a 40% off sale notification and buys a jacket she wasn't planning to get, using money set aside for transport.",
+      "fix": "Wait 24 hours before any unplanned purchase over a set amount. If you still want it the next day and it fits your budget, go ahead."
+    },
+    {
+      "id": "m2",
+      "title": "Ignoring small expenses",
+      "scenario": "Tunde buys a snack and a drink almost every day without tracking it. At the end of the month he can't explain where a third of his allowance went.",
+      "fix": "Track every expense for one week, even the tiny ones. Small daily spending adds up faster than people expect."
+    },
+    {
+      "id": "m3",
+      "title": "Late payments",
+      "scenario": "Chioma forgets to pay her phone plan on time and gets hit with a late fee, money that could have gone toward her savings goal.",
+      "fix": "Set a recurring reminder a few days before any due date, or automate the payment if possible."
+    },
+    {
+      "id": "m4",
+      "title": "Unused subscriptions",
+      "scenario": "Femi is paying for three streaming services but only actively uses one. The other two are quietly draining his budget every month.",
+      "fix": "Review every recurring subscription once a month and cancel anything you haven't used in the last 30 days."
+    },
+    {
+      "id": "m5",
+      "title": "Spending without a plan",
+      "scenario": "Blessing gets her allowance and spends freely for the first two weeks, then has almost nothing left for the rest of the month.",
+      "fix": "Split your income into categories as soon as you receive it, before you spend a naira of it."
+    }
+  ],
+  "savingsTips": [
+    "Automate a fixed amount into savings the moment you get paid, before you can spend it.",
+    "Round up small purchases and save the difference.",
+    "Name your savings goal something specific. \"New laptop\" motivates more than \"savings\".",
+    "Review your progress weekly, not just at the end of the month.",
+    "Small, consistent contributions beat occasional large ones."
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "disclaimer": "I can help with basic budgeting education, not professional financial advice.",
+  "suggestedPrompts": [
+    "How do I start budgeting?",
+    "What is a need?",
+    "How much should I save?",
+    "How do I avoid overspending?",
+    "What is the 50-30-20 rule?",
+    "What is a want?"
+  ],
+  "fallback": "I don't have an answer for that yet. Try asking about needs, wants, savings, budgeting, or the 50-30-20 rule.",
+  "entries": [
+    {
+      "keywords": [
+        "do i start",
+        "how to start",
+        "getting started",
+        "start budgeting",
+        "where to start",
+        "begin budgeting",
+        "new to budgeting",
+        "first step",
+        "how do i budget"
+      ],
+      "response": "Start with chapter 01, Budgeting Basics: list one month of income against everything you spend. Then run your real numbers through the 50-30-20 splitter. Most students begin there and adjust from what the ledger shows."
+    },
+    {
+      "keywords": [
+        "what is a need",
+        "define need",
+        "needs mean"
+      ],
+      "response": "A need is something essential for daily life, like rent, food, transport to school or work, and utilities. If you can't reasonably function without it, it's a need."
+    },
+    {
+      "keywords": [
+        "what is a want",
+        "define want",
+        "wants mean"
+      ],
+      "response": "A want is something optional that improves comfort or enjoyment, like eating out, streaming subscriptions, or new gadgets you don't strictly need yet."
+    },
+    {
+      "keywords": [
+        "how much should i save",
+        "how much to save",
+        "saving amount"
+      ],
+      "response": "A common educational guideline is the 50-30-20 rule: 50% needs, 30% wants, 20% savings. It's a starting point, adjust it to fit your own situation."
+    },
+    {
+      "keywords": [
+        "50-30-20",
+        "503020",
+        "50 30 20",
+        "budget rule"
+      ],
+      "response": "The 50-30-20 rule suggests splitting income into 50% for needs, 30% for wants, and 20% for savings. Try it yourself in the 50-30-20 Budget Module above."
+    },
+    {
+      "keywords": [
+        "overspend",
+        "avoid overspending",
+        "spending too much"
+      ],
+      "response": "Common fixes: track every expense for a week, wait 24 hours before unplanned purchases, and check for unused subscriptions. See the Money Mistakes section for more."
+    },
+    {
+      "keywords": [
+        "savings goal",
+        "save for something",
+        "set a goal"
+      ],
+      "response": "Use the Savings Goals module: enter your target amount, what you've already saved, and how much you can add monthly. It will estimate how long it will take."
+    },
+    {
+      "keywords": [
+        "hello",
+        "hi",
+        "hey"
+      ],
+      "response": "Hi! Ask me about needs, wants, savings, budgeting, or the 50-30-20 rule."
+    },
+    {
+      "keywords": [
+        "thank",
+        "thanks"
+      ],
+      "response": "You're welcome! Good luck with your budgeting."
+    }
+  ]
+}
